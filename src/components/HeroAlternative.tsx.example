@@ -1,0 +1,35 @@
+// Alternative Hero Section with Local Image
+// Replace the hero section in Home.tsx with this code if you want to use a local image
+
+/*
+{/* Hero Section with Local Image */
+/*
+<div 
+  className="relative bg-cover bg-center bg-no-repeat text-white rounded-xl p-8 text-center min-h-[400px] flex flex-col justify-center"
+  style={{
+    backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.4)), url('/images/hero-bg.jpg')`
+  }}
+>
+  <div className="relative z-10">
+    <h1 className="text-4xl md:text-5xl font-bold mb-4 drop-shadow-lg">Find Your Perfect Car</h1>
+    <p className="text-xl md:text-2xl text-gray-100 mb-6 drop-shadow-md">
+      Quality Used Cars in Florida - Competitive Prices & Excellent Service
+    </p>
+    <div className="max-w-2xl mx-auto relative">
+      <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 h-5 w-5 text-gray-400" />
+      <input
+        type="text"
+        placeholder="Search by make, model, color..."
+        value={searchQuery}
+        onChange={(e) => setSearchQuery(e.target.value)}
+        className="w-full pl-10 pr-4 py-3 rounded-lg text-gray-900 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-blue-500 shadow-lg"
+      />
+    </div>
+  </div>
+</div>
+*/
+
+// To use this:
+// 1. Create folder: public/images/
+// 2. Add your hero image: public/images/hero-bg.jpg
+// 3. Replace the hero section in Home.tsx with the code above
